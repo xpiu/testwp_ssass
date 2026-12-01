@@ -3,10 +3,11 @@
 status: todo, id: ih7om8i
 - [ ] Review the pricing page
 status: todo, id: cf35lot
-- [ ] Book the venue
+- [x] Book the venue
 status: todo, id: r1wnx77
 
 # Done
+- [ ] Send the invites
 
 <!--
 title: GitHub test VxPkg
