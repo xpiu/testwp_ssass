@@ -1,7 +1,7 @@
 # To-do
 - [ ] Write the launch post
 status: todo, id: ih7om8i
-- [ ] Review the pricing page (GitHub)
+- [ ] Review the pricing page (todoi)
 status: todo, id: cf35lot
 - [x] Book the venue
 id: r1wnx77
