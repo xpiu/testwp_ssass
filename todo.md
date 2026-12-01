@@ -5,6 +5,8 @@ status: todo, id: ih7om8i
 status: todo, id: cf35lot
 - [x] Book the venue
 id: r1wnx77
+- [ ] Added after disconnecting
+status: todo, id: tzhsixu
 
 # Done
 - [ ] Send the invites
