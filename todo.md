@@ -1,5 +1,5 @@
 # To-do
-- [ ] Write the launch post
+- [ ] Write the launch post (GitHub)
 status: todo, id: ih7om8i
 - [ ] Review the pricing page (todoi)
 status: todo, id: cf35lot
