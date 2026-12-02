@@ -7,6 +7,8 @@ status: todo, id: cf35lot
 id: r1wnx77
 - [ ] Added after disconnecting
 status: todo, id: tzhsixu
+- [ ] Added on staging adp6zg
+status: todo, id: ru8vj7a
 
 # Done
 - [ ] Pushed while staging watched adp6zg
