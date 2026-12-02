@@ -9,6 +9,7 @@ id: r1wnx77
 status: todo, id: tzhsixu
 
 # Done
+- [ ] Pushed while staging watched
 - [ ] Send the invites
 id: tfpp1ma
 
