@@ -1,14 +1,12 @@
-# To-do
-- [ ] file item 1
-status: todo, id: sfz3g3v
-- [ ] file item 2
-status: todo, id: 6tlmxcm
-- [ ] file item 3
-status: todo, id: nrazv6s
+# List
+- [ ] todoi item A
+id: lfhf8lz
+- [ ] todoi item B
+id: g0e7ubu
 
 <!--
 title: Lead QA
 uuid: Pm3t7Oj2_GVcztaowM2jO
-lists: "To-do" r6s4kvv
+lists: "List" j899dtt
 format: Embridge v0.2.2, github.com/embridge-foundation/embridge
 -->
