@@ -19,9 +19,11 @@ status: todo, id: q7pwkz0
 > @flo [2026-12-02]: another test
 >> @flo [2026-12-02]: @flo why are we working on this?
 
+# List 2
+
 <!--
 title: Git sync QA
 uuid: F6DwjFQZcqO2zsz3ntQC5
-lists: "To-do" 3hzzmm7
+lists: "To-do" 3hzzmm7, "List 2" hv055mj
 format: Embridge v0.2.2, github.com/embridge-foundation/embridge
 -->
