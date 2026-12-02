@@ -11,7 +11,7 @@ status: todo, id: q7pwkz0
   status: todo, id: j1keovy
   - [ ] another subitem .............
   status: todo, id: oh9zn1y
-- [ ] more stuff - this is an item
+- [ ] more stuff - AUTO-SYNC OFF TEST
 "ok, content", status: todo, id: 0iegvwa
 > @flo [2026-12-02]: hi
 > @flo [2026-12-02]: more stuff
