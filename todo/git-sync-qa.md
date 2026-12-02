@@ -1,7 +1,7 @@
 # To-do
 - [ ] test 1 - edited in todoi
 status: todo, id: fz33xnf
-- [ ] test 5
+- [ ] test 5 - GITHUB side
 status: todo, id: o82fjrc
 - [ ] ok - edited on Github
 status: todo, id: q7pwkz0
