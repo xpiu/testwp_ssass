@@ -10,6 +10,7 @@ status: todo, id: tzhsixu
 
 # Done
 - [ ] Pushed while staging watched
+- [ ] Pushed while staging watched
 id: muj75n0
 - [ ] Send the invites
 id: tfpp1ma
