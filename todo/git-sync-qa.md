@@ -5,6 +5,12 @@ status: todo, id: fz33xnf
 status: todo, id: o82fjrc
 - [ ] ok
 status: todo, id: q7pwkz0
+  - [ ] subitem here
+  status: todo, id: raqg6z7
+  - [ ] another subitem
+  status: todo, id: j1keovy
+  - [ ] another subitem .............
+  status: todo, id: oh9zn1y
 - [ ] more stuff - this is an item
 "ok, content", status: todo, id: 0iegvwa
 > @flo [2026-12-02]: hi
